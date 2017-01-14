@@ -1,6 +1,6 @@
 Useful to keep track of what is needed to be done. To be updated regularly.
 
-/!\ URGENT /!\ Save and load   
+~~/!\ URGENT /!\ Save and load~~   
 Diversifying mobs, items, etc   
 Mobs/item progression   
 Implementing the essence system   
